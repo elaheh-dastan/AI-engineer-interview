@@ -848,4 +848,9 @@ it will be: 2 + 1 + 10 + 2 + 2 = 17 minutes
 
    4. What is the difference between Tool Calling and MCP?
       - Tool Calling let's an LLM request a function that an application executes
-      - MCP is a standardized protocol that let's multiple AI applications discover and use tools without custom integrations.   
+      - MCP is a standardized protocol that let's multiple AI applications discover and use tools without custom integrations.
+
+   5. What is spec-driven development (SDD)?
+         spec-driven development means exactly defining what software should do before writing the code, then using that specification to guide implementation and testing.
+         there are frameworks like OpenSpec that help automate this workflow.
+         **Important distinction**: writing detailed prompts is not SDD. The key difference is maintaining an explicit, reviewable specification.
