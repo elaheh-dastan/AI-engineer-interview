@@ -854,3 +854,6 @@ it will be: 2 + 1 + 10 + 2 + 2 = 17 minutes
          spec-driven development means exactly defining what software should do before writing the code, then using that specification to guide implementation and testing.
          there are frameworks like OpenSpec that help automate this workflow.
          **Important distinction**: writing detailed prompts is not SDD. The key difference is maintaining an explicit, reviewable specification.
+
+## provectus
+1. Have you used Chunking?
